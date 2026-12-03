@@ -2,6 +2,10 @@
 
 # Laravel Rust Postmark
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-postmark?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-postmark/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-postmark/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-postmark/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-postmark?style=flat-square)](LICENSE.md)
+
 Postmark API client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - sending: single, from a template, and in batches;
