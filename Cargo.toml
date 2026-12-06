@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-postmark"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Postmark API client for Laravel for Rust: send (single, template, batch), templates, bounces, messages, stats, suppressions"
@@ -9,7 +9,7 @@ repository = "https://github.com/jeffersongoncalves/laravel-rust-postmark"
 keywords = ["laravel", "postmark", "email", "transactional-email", "api-client"]
 
 [dependencies]
-laravel-rust = { version = "0.1.4", default-features = false }
+laravel-rust = { version = "0.2.0", default-features = false }
 serde_json = "1.0.154"
 
 [dev-dependencies]
