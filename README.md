@@ -25,7 +25,7 @@ Rust port of [jeffersongoncalves/laravel-postmark](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-postmark = "0.2"
+jeffersongoncalves-laravel-rust-postmark = "0.2"
 ```
 
 ```rust
